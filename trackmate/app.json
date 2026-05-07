@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "TrackMate",
+    "slug": "trackmate",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "trackmate",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "ios": { "supportsTablet": true },
+    "android": { "adaptiveIcon": { "backgroundColor": "#ffffff" } }
+  }
+}
